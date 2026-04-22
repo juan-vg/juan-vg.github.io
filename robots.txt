@@ -1,4 +1,16 @@
+# Hello, fellow hacker.
+# You're the kind of person who checks robots.txt.
+# I respect that.
+#
+# Since you're here, maybe you'd enjoy a challenge?
+# There's a hidden page on this site.
+#
+# Hint: decode this — aHR0cHM6Ly9qdWFuLXZnLmdpdGh1Yi5pby9zZWNyZXQuaHRtbA==
+#
+# Good luck.
+
 User-agent: *
 Allow: /
+Disallow: /secret.html
 
 Sitemap: https://juan-vg.github.io/sitemap.xml

@@ -348,6 +348,7 @@ a:hover {
     color: var(--text-secondary);
     margin-bottom: 0.4rem;
     padding-left: 1.6rem;
+    white-space: pre;
 }
 
 .terminal-output.accent {
@@ -1761,13 +1762,158 @@ body.light .hero-terminal {
     }
 }
 
+/* ============================================
+   Easter Eggs
+   ============================================ */
+
+/* --- Matrix Rain Canvas --- */
+#matrix-rain {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0.15;
+}
+
+/* --- CRT Scanlines & Effects (Hacker Mode) --- */
+body.hacker-mode::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0) 0px,
+        rgba(0, 0, 0, 0) 1px,
+        rgba(0, 0, 0, 0.15) 1px,
+        rgba(0, 0, 0, 0.15) 2px
+    );
+    animation: crt-flicker 0.15s infinite;
+}
+
+body.hacker-mode::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9998;
+    pointer-events: none;
+    background: radial-gradient(ellipse at center, transparent 50%, rgba(0, 0, 0, 0.4) 100%);
+}
+
+body.hacker-mode {
+    --accent: #00ff41;
+    --accent-dim: rgba(0, 255, 65, 0.1);
+    --accent-glow: rgba(0, 255, 65, 0.4);
+}
+
+body.hacker-mode .hero-name,
+body.hacker-mode .section-title,
+body.hacker-mode h3 {
+    text-shadow: 0 0 10px rgba(0, 255, 65, 0.5);
+}
+
+body.hacker-mode .nav-logo {
+    color: #00ff41 !important;
+    text-shadow: 0 0 10px rgba(0, 255, 65, 0.7);
+}
+
+@keyframes crt-flicker {
+    0% { opacity: 0.97; }
+    5% { opacity: 0.95; }
+    10% { opacity: 0.98; }
+    15% { opacity: 0.96; }
+    20% { opacity: 0.99; }
+    50% { opacity: 0.96; }
+    80% { opacity: 0.98; }
+    100% { opacity: 0.97; }
+}
+
+/* Activation flash */
+.hacker-flash {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #00ff41;
+    z-index: 99999;
+    pointer-events: none;
+    animation: flash-fade 0.6s ease-out forwards;
+}
+
+@keyframes flash-fade {
+    0% { opacity: 0.8; }
+    100% { opacity: 0; }
+}
+
+/* --- Interactive Terminal --- */
+.hero-terminal.interactive {
+    cursor: text;
+    box-shadow: 0 25px 60px rgba(0, 212, 170, 0.2), 0 0 40px rgba(0, 212, 170, 0.1);
+    border-color: var(--accent);
+}
+
+.hero-terminal.interactive .terminal-body {
+    overflow-y: auto;
+    justify-content: flex-start;
+    scrollbar-width: thin;
+    scrollbar-color: var(--accent) transparent;
+}
+
+.hero-terminal.interactive .terminal-body::-webkit-scrollbar {
+    width: 4px;
+}
+
+.hero-terminal.interactive .terminal-body::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.hero-terminal.interactive .terminal-body::-webkit-scrollbar-thumb {
+    background: var(--accent);
+    border-radius: 2px;
+}
+
+.terminal-input-line {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.terminal-input {
+    background: none;
+    border: none;
+    outline: none;
+    color: var(--text-primary);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    flex: 1;
+    caret-color: var(--accent);
+    padding: 0;
+    margin: 0;
+}
+
+.terminal-output.error {
+    color: #ff5046;
+}
+
+
 /* --- Print / PDF --- */
 @media print {
     /* Hide non-print elements */
-    #particles, .nav, .scroll-indicator, .hero-links, #pdf-btn,
+    #particles, #matrix-rain, .nav, .scroll-indicator, .hero-links, #pdf-btn,
     .nav-toggle, .footer-sub, .back-to-top, .theme-toggle,
     .about-photo-wrapper, .photo-border, .terminal-bar,
-    #typing-line, .cursor, .terminal-line {
+    #typing-line, .cursor, .terminal-line, .hacker-flash {
         display: none !important;
     }
 
