@@ -3,6 +3,43 @@
    Dark, modern, techy theme
    ============================================ */
 
+/* --- Self-hosted Fonts --- */
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300 700;
+    font-display: swap;
+    src: url(fonts/inter-latin.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300 700;
+    font-display: swap;
+    src: url(fonts/inter-latin-ext.woff2) format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    font-style: normal;
+    font-weight: 400 500;
+    font-display: swap;
+    src: url(fonts/jetbrains-mono-latin.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    font-style: normal;
+    font-weight: 400 500;
+    font-display: swap;
+    src: url(fonts/jetbrains-mono-latin-ext.woff2) format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
 /* --- CSS Variables --- */
 :root {
     --bg-primary: #0a0e17;
@@ -1407,6 +1444,13 @@ a:hover {
     font-family: var(--font-mono);
 }
 
+.testimonial-context {
+    font-size: 0.7rem !important;
+    color: var(--text-secondary) !important;
+    font-style: italic;
+    margin-top: 0.15rem;
+}
+
 /* --- Contact --- */
 .contact-content {
     text-align: center;
@@ -1723,7 +1767,7 @@ body.light .hero-terminal {
     #particles, .nav, .scroll-indicator, .hero-links, #pdf-btn,
     .nav-toggle, .footer-sub, .back-to-top, .theme-toggle,
     .about-photo-wrapper, .photo-border, .terminal-bar,
-    #typing-line, .cursor {
+    #typing-line, .cursor, .terminal-line {
         display: none !important;
     }
 
@@ -1738,7 +1782,22 @@ body.light .hero-terminal {
         transform: none !important;
     }
 
-    /* Base */
+    /* Base — force all text readable on white */
+    :root {
+        --bg-primary: #ffffff;
+        --bg-secondary: #ffffff;
+        --bg-card: #ffffff;
+        --bg-card-hover: #ffffff;
+        --text-primary: #1a1a1a;
+        --text-secondary: #444;
+        --text-muted: #777;
+        --accent: #0a7d64;
+        --accent-dim: rgba(10, 125, 100, 0.08);
+        --accent-glow: transparent;
+        --accent-secondary: #4338ca;
+        --border: #ddd;
+    }
+
     body {
         background: white !important;
         color: #1a1a1a !important;
@@ -1835,6 +1894,11 @@ body.light .hero-terminal {
         font-size: 13pt;
         margin-bottom: 0.3cm;
         color: #1a1a1a !important;
+        border-color: #ddd !important;
+    }
+
+    .section-title::after {
+        background: #ddd !important;
     }
 
     .section-number {
@@ -2015,11 +2079,16 @@ body.light .hero-terminal {
     .project-title {
         font-size: 10pt;
         color: #1a1a1a !important;
+        font-weight: 600;
     }
 
     .project-desc {
         font-size: 8.5pt;
         color: #333 !important;
+    }
+
+    .project-icon {
+        display: none;
     }
 
     /* Open Source */
@@ -2062,6 +2131,8 @@ body.light .hero-terminal {
 
     .contrib-title, .speaking-title {
         font-size: 9pt;
+        color: #1a1a1a !important;
+        font-weight: 600;
     }
 
     .contrib-desc, .speaking-desc {

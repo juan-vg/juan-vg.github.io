@@ -273,6 +273,18 @@ function initPDF() {
 
     btn.addEventListener('click', (e) => {
         e.preventDefault();
+
+        // Force all counters to their final values before printing
+        document.querySelectorAll('.stat-number').forEach(el => {
+            const target = el.getAttribute('data-target');
+            if (target) el.textContent = target;
+        });
+
+        // Force all reveal animations to be visible
+        document.querySelectorAll('.reveal').forEach(el => {
+            el.classList.add('visible');
+        });
+
         window.print();
     });
 }
