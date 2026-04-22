@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://juan-vg.github.io/sitemap.xml

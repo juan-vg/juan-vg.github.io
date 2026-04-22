@@ -3,6 +3,7 @@
    ============================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
+    initThemeToggle();
     initParticles();
     initNav();
     initTyping();
@@ -10,10 +11,30 @@ document.addEventListener('DOMContentLoaded', () => {
     initCounters();
     initPDF();
     initFooterYear();
+    initBackToTop();
 });
+
+/* --- Theme Toggle --- */
+function initThemeToggle() {
+    const btn = document.getElementById('theme-toggle');
+    if (!btn) return;
+
+    // Restore saved preference
+    if (localStorage.getItem('theme') === 'light') {
+        document.body.classList.add('light');
+    }
+
+    btn.addEventListener('click', () => {
+        document.body.classList.toggle('light');
+        const isLight = document.body.classList.contains('light');
+        localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    });
+}
 
 /* --- Particle Background --- */
 function initParticles() {
+    // Skip on small screens for performance
+    if (window.innerWidth < 768) return;
     const canvas = document.getElementById('particles');
     const ctx = canvas.getContext('2d');
     let particles = [];
@@ -260,4 +281,18 @@ function initPDF() {
 function initFooterYear() {
     const el = document.querySelector('.footer-year');
     if (el) el.textContent = `© ${new Date().getFullYear()}`;
+}
+
+/* --- Back to Top --- */
+function initBackToTop() {
+    const btn = document.getElementById('back-to-top');
+    if (!btn) return;
+
+    window.addEventListener('scroll', () => {
+        btn.classList.toggle('visible', window.scrollY > 600);
+    }, { passive: true });
+
+    btn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
 }
