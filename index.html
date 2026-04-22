@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Juan Vela — Senior Platform Engineer</title>
-    <meta name="description" content="Juan Vela — Senior Platform Engineer. Systems design, distributed systems, automation, cybersecurity, and DevOps.">
+    <title>Juan Vela | Senior Platform Engineer</title>
+    <meta name="description" content="Juan Vela - Senior Platform Engineer. Systems design, distributed systems, automation, cybersecurity, and DevOps.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -25,7 +25,9 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#opensource">Open Source</a></li>
                 <li><a href="#education">Education</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
                 <li><a href="#contact">Contact</a></li>
                 <li><a href="#" id="pdf-btn" class="nav-cta">Download PDF</a></li>
             </ul>
@@ -37,18 +39,32 @@
         <div class="hero-content">
             <div class="hero-terminal">
                 <div class="terminal-bar">
-                    <span class="terminal-dot red"></span>
-                    <span class="terminal-dot yellow"></span>
-                    <span class="terminal-dot green"></span>
-                    <span class="terminal-title">juan@platform:~</span>
+                    <span class="terminal-title">juan@platform: ~</span>
+                    <div class="terminal-controls">
+                        <span class="terminal-btn minimize">
+                            <svg viewBox="0 0 12 12"><line x1="2" y1="6" x2="10" y2="6" stroke="currentColor" stroke-width="1.5"/></svg>
+                        </span>
+                        <span class="terminal-btn maximize">
+                            <svg viewBox="0 0 12 12"><rect x="2" y="2" width="8" height="8" rx="1" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+                        </span>
+                        <span class="terminal-btn close">
+                            <svg viewBox="0 0 12 12"><line x1="2" y1="2" x2="10" y2="10" stroke="currentColor" stroke-width="1.5"/><line x1="10" y1="2" x2="2" y2="10" stroke="currentColor" stroke-width="1.5"/></svg>
+                        </span>
+                    </div>
                 </div>
                 <div class="terminal-body">
                     <p class="terminal-line"><span class="prompt">$</span> <span class="cmd">whoami</span></p>
                     <h1 class="hero-name glitch" data-text="Juan Vela">Juan Vela</h1>
+                    <p class="terminal-line"><span class="prompt">$</span> <span class="cmd">id</span></p>
+                    <p class="terminal-output"><span class="t-key">uid=</span>0<span class="t-val">(root)</span> <span class="t-key">gid=</span>1337<span class="t-val">(leet)</span> <span class="t-key">groups=</span><span class="t-val">platform,sre,devops,opensource,hackers</span></p>
                     <p class="terminal-line"><span class="prompt">$</span> <span class="cmd">cat role.txt</span></p>
-                    <h2 class="hero-title">Senior Platform Engineer</h2>
+                    <p class="terminal-output accent">Senior Platform Engineer @ Lansweeper</p>
                     <p class="terminal-line"><span class="prompt">$</span> <span class="cmd">echo $LOCATION</span></p>
-                    <p class="hero-location">Barcelona, Spain</p>
+                    <p class="terminal-output">Málaga, Spain</p>
+                    <p class="terminal-line"><span class="prompt">$</span> <span class="cmd">cat interests.json | jq -r '.[]'</span></p>
+                    <p class="terminal-output dim">"systems design" "distributed systems" "automation" "cybersecurity" "devops" "open source"</p>
+                    <p class="terminal-line"><span class="prompt">$</span> <span class="cmd">uptime -p</span></p>
+                    <p class="terminal-output">8+ years in production</p>
                     <p class="terminal-line cursor"><span class="prompt">$</span> <span class="cmd typing" id="typing"></span><span class="blink">_</span></p>
                 </div>
             </div>
@@ -84,23 +100,24 @@
                     <div class="photo-border"></div>
                 </div>
                 <div class="about-text">
-                    <p>Computing engineer with a genuine passion for what I do. I have the ability to see the <strong>big picture</strong> while also digging into the <strong>smallest details</strong> — a combination that makes me effective at designing and operating complex systems.</p>
-                    <p>I love challenges, especially when they involve <strong>systems design</strong>, <strong>distributed systems</strong>, <strong>automation</strong>, <strong>cybersecurity</strong>, and <strong>DevOps</strong>. My mission is to enable and ease developers' lives — building platforms, tooling, and infrastructure that let teams ship faster and safer.</p>
-                    <p>Outside of work, you'll find me tinkering with <strong>Arduino</strong> and <strong>Raspberry Pi</strong> projects, exploring hardware hacking, or diving into CTF challenges.</p>
-                    <div class="about-stats">
-                        <div class="stat">
-                            <span class="stat-number" data-target="8">0</span><span class="stat-symbol">+</span>
-                            <span class="stat-label">Years Experience</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number" data-target="6">0</span><span class="stat-symbol">+</span>
-                            <span class="stat-label">Companies</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number" data-target="3">0</span>
-                            <span class="stat-label">Cloud Providers</span>
-                        </div>
-                    </div>
+                    <p>Computing engineer with a genuine passion for what I do. I see the <strong>big picture</strong> while digging into the <strong>smallest details</strong>, and that combination is what makes me effective at designing and operating complex systems. I started coding at 14, and that curiosity hasn't stopped since.</p>
+                    <p>I love challenges, especially when they involve <strong>systems design</strong>, <strong>distributed systems</strong>, <strong>automation</strong>, <strong>cybersecurity</strong>, and <strong>DevOps</strong>. My mission is to enable and ease developers' lives by building platforms, tooling, and infrastructure that let teams ship faster and safer. For me, DevOps is above all a philosophy of <strong>collaboration</strong> between Dev and Ops, and I bring both sides to the table.</p>
+                    <p>I'm a strong advocate of <strong>open source</strong>. There are probably only a few open source projects I've worked with that I haven't contributed to in some way, whether through PRs, detailed bug reports, or architectural discussions.</p>
+                    <p>Outside of work, you'll find me tinkering with <strong>Arduino</strong> and <strong>Raspberry Pi</strong> projects (gardening automation, building drones from scratch, DIY NAS), exploring hardware hacking, enjoying craft beers, skiing, or traveling to discover new cultures and flavors.</p>
+                </div>
+            </div>
+            <div class="about-stats reveal">
+                <div class="stat" data-tooltip="Since 2017: SysAdmin, DevOps, SRE, Platform Engineering">
+                    <div class="stat-top"><span class="stat-number" data-target="8">0</span><span class="stat-symbol">+</span></div>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat" data-tooltip="BIFI, Hiberus, Brainy, Privalia, Veepee, Geko Cloud, Lansweeper">
+                    <div class="stat-top"><span class="stat-number" data-target="7">0</span></div>
+                    <span class="stat-label">Companies</span>
+                </div>
+                <div class="stat" data-tooltip="AWS, GCP">
+                    <div class="stat-top"><span class="stat-number" data-target="2">0</span></div>
+                    <span class="stat-label">Cloud Providers</span>
                 </div>
             </div>
         </div>
@@ -121,6 +138,7 @@
                             <span class="timeline-company">Lansweeper</span>
                         </div>
                         <span class="timeline-date">Aug 2023 — Present</span>
+                        <p class="timeline-desc">Building and maintaining the platform that enables development teams to ship faster and safer. Infrastructure as Code, Kubernetes cluster management, CI/CD pipelines, and developer tooling at scale.</p>
                         <div class="timeline-tags">
                             <span class="tag">AWS</span>
                             <span class="tag">Kubernetes</span>
@@ -139,6 +157,7 @@
                             <span class="timeline-company">Geko Cloud</span>
                         </div>
                         <span class="timeline-date">Dec 2022 — Aug 2023</span>
+                        <p class="timeline-desc">Helped customers design and architect cloud solutions on GCP. Infrastructure as Code with Terraform/Terragrunt, CI/CD pipelines, and GitOps workflows for scalable, resilient architectures.</p>
                         <div class="timeline-tags">
                             <span class="tag">GCP</span>
                             <span class="tag">Terraform</span>
@@ -156,6 +175,7 @@
                             <span class="timeline-company">Geko Cloud</span>
                         </div>
                         <span class="timeline-date">Dec 2020 — Dec 2022</span>
+                        <p class="timeline-desc">Created and led the SRE team from scratch. Managed multiple customers and their KPIs, built proactive monitoring, HA architectures, and incident response processes. Mentored team members to be critical and self-demanding.</p>
                         <div class="timeline-tags">
                             <span class="tag">GCP</span>
                             <span class="tag">Terraform</span>
@@ -189,6 +209,7 @@
                             <span class="timeline-company">Veepee</span>
                         </div>
                         <span class="timeline-date">Jun 2019 — Mar 2020</span>
+                        <p class="timeline-desc">Systems operations in a high-traffic e-commerce environment. Infrastructure automation, incident response, and reliability improvements.</p>
                         <div class="timeline-tags">
                             <span class="tag">Terraform</span>
                             <span class="tag">DevOps</span>
@@ -285,6 +306,7 @@
                         <span class="skill-tag">Terraform</span>
                         <span class="skill-tag">Terragrunt</span>
                         <span class="skill-tag">Helm</span>
+                        <span class="skill-tag">Envoy</span>
                         <span class="skill-tag">OpenStack</span>
                     </div>
                 </div>
@@ -299,7 +321,9 @@
                         <span class="skill-tag">TypeScript</span>
                         <span class="skill-tag">Bash</span>
                         <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C/C++</span>
                         <span class="skill-tag">React</span>
+                        <span class="skill-tag">Flask</span>
                     </div>
                 </div>
                 <div class="skill-category">
@@ -312,6 +336,7 @@
                         <span class="skill-tag">ArgoCD</span>
                         <span class="skill-tag">Jenkins</span>
                         <span class="skill-tag">GitOps</span>
+                        <span class="skill-tag">Ansible</span>
                         <span class="skill-tag">CI/CD Pipelines</span>
                     </div>
                 </div>
@@ -322,6 +347,7 @@
                     <h3>Security & Monitoring</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Cybersecurity</span>
+                        <span class="skill-tag">Digital Forensics</span>
                         <span class="skill-tag">Kyverno</span>
                         <span class="skill-tag">Monitoring</span>
                         <span class="skill-tag">Observability</span>
@@ -339,6 +365,8 @@
                         <span class="skill-tag">Linux</span>
                         <span class="skill-tag">Networking</span>
                         <span class="skill-tag">Virtualization</span>
+                        <span class="skill-tag">LVM/RAID</span>
+                        <span class="skill-tag">Systemd</span>
                     </div>
                 </div>
                 <div class="skill-category">
@@ -358,12 +386,121 @@
         </div>
     </section>
 
-    <!-- Education -->
+    <!-- Open Source -->
+    <section class="section section-alt" id="opensource">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="section-number">04.</span> Open Source & Community
+            </h2>
+            <div class="opensource-intro reveal">
+                <p>I'm a strong believer in open source and giving back to the community. As an engineer, I constantly dig into source code to understand what's going on under the hood. When I find bugs or things that could be better, I contribute back. Detailed issues, PRs, architectural discussions... there are very few open source projects I've worked with that I haven't contributed to in some way. Here are some of the <strong>cloud-native</strong>, <strong>IaC</strong>, and <strong>service mesh</strong> projects I've been involved with.</p>
+            </div>
+            <div class="github-projects" id="github-projects">
+                <a href="https://github.com/juan-vg/kyverno" target="_blank" rel="noopener" class="gh-card reveal">
+                    <div class="gh-card-header">
+                        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
+                        <span class="gh-card-name">kyverno</span>
+                        <span class="gh-fork-badge">contribution</span>
+                    </div>
+                    <p class="gh-card-desc">Cloud Native Policy Management for Kubernetes. Validates, mutates, and generates configurations using admission controls and policy reports.</p>
+                    <div class="gh-card-meta">
+                        <span><span class="gh-lang-dot" style="background:#00add8"></span>Go</span>
+                    </div>
+                </a>
+                <a href="https://github.com/juan-vg/terragrunt" target="_blank" rel="noopener" class="gh-card reveal">
+                    <div class="gh-card-header">
+                        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
+                        <span class="gh-card-name">terragrunt</span>
+                        <span class="gh-fork-badge">contribution</span>
+                    </div>
+                    <p class="gh-card-desc">Flexible orchestration tool that allows Infrastructure as Code written in OpenTofu/Terraform to scale across environments and teams.</p>
+                    <div class="gh-card-meta">
+                        <span><span class="gh-lang-dot" style="background:#00add8"></span>Go</span>
+                    </div>
+                </a>
+                <a href="https://github.com/juan-vg/external-dns" target="_blank" rel="noopener" class="gh-card reveal">
+                    <div class="gh-card-header">
+                        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
+                        <span class="gh-card-name">external-dns</span>
+                        <span class="gh-fork-badge">contribution</span>
+                    </div>
+                    <p class="gh-card-desc">Synchronizes exposed Kubernetes Services and Ingresses with DNS providers like AWS Route53, Google CloudDNS, and others.</p>
+                    <div class="gh-card-meta">
+                        <span><span class="gh-lang-dot" style="background:#00add8"></span>Go</span>
+                    </div>
+                </a>
+                <a href="https://github.com/juan-vg/kube-no-trouble" target="_blank" rel="noopener" class="gh-card reveal">
+                    <div class="gh-card-header">
+                        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
+                        <span class="gh-card-name">kube-no-trouble</span>
+                        <span class="gh-fork-badge">contribution</span>
+                    </div>
+                    <p class="gh-card-desc">Easily check your Kubernetes clusters for use of deprecated APIs before upgrades. Essential tool for smooth cluster lifecycle management.</p>
+                    <div class="gh-card-meta">
+                        <span><span class="gh-lang-dot" style="background:#00add8"></span>Go</span>
+                    </div>
+                </a>
+                <a href="https://github.com/juan-vg/terrakube" target="_blank" rel="noopener" class="gh-card reveal">
+                    <div class="gh-card-header">
+                        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
+                        <span class="gh-card-name">terrakube</span>
+                        <span class="gh-fork-badge">contribution</span>
+                    </div>
+                    <p class="gh-card-desc">Open source IaC Automation and Collaboration Software. A self-hosted alternative for managing Terraform/OpenTofu workflows at scale.</p>
+                    <div class="gh-card-meta">
+                        <span><span class="gh-lang-dot" style="background:#b07219"></span>Java</span>
+                    </div>
+                </a>
+                <a href="https://github.com/juan-vg/terraform-pr-commenter" target="_blank" rel="noopener" class="gh-card reveal">
+                    <div class="gh-card-header">
+                        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
+                        <span class="gh-card-name">terraform-pr-commenter</span>
+                        <span class="gh-fork-badge">contribution</span>
+                    </div>
+                    <p class="gh-card-desc">GitHub Action that adds opinionated comments to pull requests from Terraform fmt, init, and plan output for better code review workflows.</p>
+                    <div class="gh-card-meta">
+                        <span><span class="gh-lang-dot" style="background:#89e051"></span>Shell</span>
+                    </div>
+                </a>
+                <a href="https://github.com/juan-vg/envoy" target="_blank" rel="noopener" class="gh-card reveal">
+                    <div class="gh-card-header">
+                        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
+                        <span class="gh-card-name">envoy</span>
+                        <span class="gh-fork-badge">contribution</span>
+                    </div>
+                    <p class="gh-card-desc">Cloud-native high-performance edge/middle/service proxy. CNCF graduated project powering modern service mesh architectures.</p>
+                    <div class="gh-card-meta">
+                        <span><span class="gh-lang-dot" style="background:#f34b7d"></span>C++</span>
+                    </div>
+                </a>
+                <a href="https://github.com/juan-vg/envoy-ratelimit" target="_blank" rel="noopener" class="gh-card reveal">
+                    <div class="gh-card-header">
+                        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
+                        <span class="gh-card-name">envoy-ratelimit</span>
+                    </div>
+                    <p class="gh-card-desc">Go-based rate limiting service for Envoy proxy. Implements global rate limiting to protect services from traffic spikes and abuse.</p>
+                    <div class="gh-card-meta">
+                        <span><span class="gh-lang-dot" style="background:#00add8"></span>Go</span>
+                    </div>
+                </a>
+            </div>
+            <div class="opensource-cta reveal">
+                <a href="https://github.com/juan-vg" target="_blank" rel="noopener" class="btn-outline">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                    View all repositories on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications -->
     <section class="section section-alt" id="education">
         <div class="container">
             <h2 class="section-title reveal">
-                <span class="section-number">04.</span> Education
+                <span class="section-number">05.</span> Education & Certifications
             </h2>
+
+            <!-- Degree -->
             <div class="education-card reveal">
                 <div class="edu-icon">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg>
@@ -374,14 +511,109 @@
                     <p class="edu-detail">Specialty in Systems Administration. Additional focus on hardware, virtualization internals, and low-level systems.</p>
                 </div>
             </div>
+
+            <!-- Certifications -->
+            <h3 class="subsection-title reveal">Certifications</h3>
+            <div class="certs-grid reveal">
+                <div class="cert-card">
+                    <div class="cert-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Certified Hacking Forensic Investigator v9 (CHFI)</h4>
+                        <p class="cert-issuer">EC-Council</p>
+                        <p class="cert-date">Issued Jun 2018</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h4>DevOps Tools Engineer</h4>
+                        <p class="cert-issuer">Linux Professional Institute (LPI)</p>
+                        <p class="cert-date">Issued Sep 2018</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Courses -->
+            <h3 class="subsection-title reveal">Courses & Training</h3>
+            <div class="courses-list reveal">
+                <div class="course-item">
+                    <span class="course-bullet"></span>
+                    <span>Malware Analysis — AI2Arag&oacute;n</span>
+                </div>
+                <div class="course-item">
+                    <span class="course-bullet"></span>
+                    <span>Cybersecurity Fundamentals — AI2Arag&oacute;n</span>
+                </div>
+                <div class="course-item">
+                    <span class="course-bullet"></span>
+                    <span>CHFIv9 — Computer Hacking Forensic Investigator — EC-Council / CTA</span>
+                </div>
+                <div class="course-item">
+                    <span class="course-bullet"></span>
+                    <span>DevOps Tools Engineer — LPI / CTA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="section-number">06.</span> What People Say
+            </h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">
+                        <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179zm10 0C13.553 16.227 13 15 13 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179z"/></svg>
+                        <p>Sometimes you expect a Gardener and you get a <strong>"Bonsai Master"</strong>. Someone obsessed with perfection, detail and who truly loves his profession. Working with him was a great experience cause I always got the feeling we were working in a "state of the art" but at the same time, he was making sure I understand all the consequences and costs.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <strong>Jordi Torra</strong>
+                            <span>Co-Founder & CTO at FinLoop</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">
+                        <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179zm10 0C13.553 16.227 13 15 13 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179z"/></svg>
+                        <p>At Circutor, Juan joined our team as an external DevOps specialist. The levels of productivity that we achieved, thanks to his work in setting up our development and production environment, <strong>would have been unthinkable months ago</strong>. On many occasions, I asked him to find solutions for specific problems we were facing. He never gave up. He consistently pushed the boundaries to find solutions.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <strong>Xavier Ordu&ntilde;a</strong>
+                            <span>Data & Software Engineering</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">
+                        <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179zm10 0C13.553 16.227 13 15 13 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621.537-.278 1.24-.375 1.929-.311 1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 01-3.5 3.5c-1.073 0-2.099-.49-2.748-1.179z"/></svg>
+                        <p>He has an advanced knowledge in everything related with systems and DevOps principles. Also, he has a <strong>restless mind to learn new technologies</strong> and to share with other people his skills. In the personal aspect, is really easy to work with him. I strongly recommend to work with him.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <strong>David Ant&oacute;n Lou</strong>
+                            <span>Technical Lead at Privalia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- Contact -->
-    <section class="section" id="contact">
+    <section class="section section-alt" id="contact">
         <div class="container">
             <h2 class="section-title reveal">
-                <span class="section-number">05.</span> Get In Touch
+                <span class="section-number">07.</span> Get In Touch
             </h2>
             <div class="contact-content reveal">
                 <p class="contact-text">Interested in working together or just want to say hi? Feel free to reach out.</p>
@@ -402,7 +634,7 @@
     <!-- Footer -->
     <footer class="footer">
         <p>Designed & built by Juan Vela <span class="footer-year"></span></p>
-        <p class="footer-sub">Built with vanilla HTML, CSS & JS — no frameworks needed.</p>
+        <p class="footer-sub">Built with vanilla HTML, CSS & JS. No frameworks needed.</p>
     </footer>
 
     <script src="script.js"></script>

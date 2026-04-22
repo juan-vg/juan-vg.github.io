@@ -145,6 +145,10 @@ function initTyping() {
         'hacking hardware for fun',
         'securing infrastructure',
         'turning coffee into YAML',
+        'contributing to open source',
+        'building drones with Arduino',
+        'debugging like a detective',
+        'making infrastructure immutable',
     ];
 
     let phraseIndex = 0;
