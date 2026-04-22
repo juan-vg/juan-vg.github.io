@@ -733,6 +733,99 @@ a:hover {
     border: 1px solid rgba(99, 102, 241, 0.2);
 }
 
+/* --- Timeline lists --- */
+.timeline-list {
+    list-style: none;
+    margin: 0.75rem 0;
+    padding: 0;
+}
+
+.timeline-list li {
+    position: relative;
+    padding-left: 1.25rem;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 0.35rem;
+}
+
+.timeline-list li::before {
+    content: '▹';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-size: 0.9rem;
+}
+
+.timeline-note {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-top: 0.5rem;
+}
+
+/* --- Growth sub-timeline --- */
+.timeline-growth {
+    margin: 1rem 0;
+    padding-left: 1rem;
+    border-left: 2px solid rgba(0, 212, 170, 0.2);
+}
+
+.growth-step {
+    display: flex;
+    gap: 0.75rem;
+    padding: 0.75rem 0;
+    position: relative;
+}
+
+.growth-step + .growth-step {
+    border-top: 1px solid var(--border);
+}
+
+.growth-marker {
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    margin-top: 0.4rem;
+    position: relative;
+}
+
+.growth-marker::before {
+    content: '';
+    position: absolute;
+    left: -1.35rem;
+    top: 50%;
+    width: 1rem;
+    height: 1px;
+    background: rgba(0, 212, 170, 0.2);
+}
+
+.growth-info {
+    flex: 1;
+}
+
+.growth-info strong {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    display: block;
+    margin-bottom: 0.1rem;
+}
+
+.growth-info span {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+}
+
+.growth-info p {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-top: 0.4rem;
+    line-height: 1.5;
+}
+
 /* --- Skills --- */
 .skills-grid {
     display: grid;
@@ -811,6 +904,50 @@ a:hover {
 .skill-tag:hover {
     background: rgba(0, 212, 170, 0.2);
     border-color: var(--accent);
+}
+
+/* --- Projects --- */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+.project-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    transition: all var(--transition);
+}
+
+.project-card:hover {
+    border-color: rgba(0, 212, 170, 0.2);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.project-header {
+    margin-bottom: 0.75rem;
+}
+
+.project-header h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.project-card p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
 }
 
 /* --- Open Source --- */
@@ -991,6 +1128,118 @@ a:hover {
 .edu-detail {
     color: var(--text-secondary);
     font-size: 0.95rem;
+}
+
+/* --- Contributions list --- */
+.contributions-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.contrib-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.85rem;
+}
+
+.contrib-name {
+    font-weight: 600;
+    color: var(--text-primary);
+    white-space: nowrap;
+}
+
+.contrib-lang {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: var(--accent);
+    background: var(--accent-dim);
+    padding: 0.1rem 0.5rem;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.contrib-detail {
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    margin-left: auto;
+    text-align: right;
+}
+
+/* --- Speaking & Writing --- */
+.speaking-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.speaking-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 1rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition: all var(--transition);
+}
+
+.speaking-link {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.speaking-link:hover {
+    border-color: rgba(0, 212, 170, 0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.speaking-icon {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    color: var(--accent);
+    margin-top: 0.1rem;
+}
+
+.speaking-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.speaking-info strong {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    display: block;
+    margin-bottom: 0.15rem;
+}
+
+.speaking-info p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* --- About languages --- */
+.about-languages {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    background: var(--accent-dim);
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.about-languages strong {
+    color: var(--accent);
 }
 
 /* --- Certifications & Courses --- */
@@ -1313,8 +1562,20 @@ a:hover {
     .github-projects,
     .certs-grid,
     .courses-list,
-    .testimonials-grid {
+    .testimonials-grid,
+    .projects-grid,
+    .contributions-list,
+    .speaking-grid {
         grid-template-columns: 1fr;
+    }
+
+    .contrib-item {
+        flex-wrap: wrap;
+    }
+
+    .contrib-detail {
+        margin-left: 0;
+        text-align: left;
     }
 
     .contact-links {
@@ -1384,7 +1645,7 @@ a:hover {
         color: #0a7d64;
     }
 
-    .timeline-content, .skill-category, .education-card, .contact-card, .gh-card, .cert-card, .testimonial-card, .course-item {
+    .timeline-content, .skill-category, .education-card, .contact-card, .gh-card, .cert-card, .testimonial-card, .course-item, .project-card, .contrib-item, .speaking-item {
         background: white;
         border: 1px solid #ddd;
         box-shadow: none;

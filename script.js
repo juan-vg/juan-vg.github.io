@@ -149,6 +149,8 @@ function initTyping() {
         'building drones with Arduino',
         'debugging like a detective',
         'making infrastructure immutable',
+        'using AI as a force multiplier',
+        'adapting to new paradigms',
     ];
 
     let phraseIndex = 0;

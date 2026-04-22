@@ -25,6 +25,7 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#opensource">Open Source</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#testimonials">Testimonials</a></li>
@@ -103,7 +104,9 @@
                     <p>Computing engineer with a genuine passion for what I do. I see the <strong>big picture</strong> while digging into the <strong>smallest details</strong>, and that combination is what makes me effective at designing and operating complex systems. I started coding at 14, and that curiosity hasn't stopped since.</p>
                     <p>I love challenges, especially when they involve <strong>systems design</strong>, <strong>distributed systems</strong>, <strong>automation</strong>, <strong>cybersecurity</strong>, and <strong>DevOps</strong>. My mission is to enable and ease developers' lives by building platforms, tooling, and infrastructure that let teams ship faster and safer. For me, DevOps is above all a philosophy of <strong>collaboration</strong> between Dev and Ops, and I bring both sides to the table.</p>
                     <p>I'm a strong advocate of <strong>open source</strong>. There are probably only a few open source projects I've worked with that I haven't contributed to in some way, whether through PRs, detailed bug reports, or architectural discussions.</p>
+                    <p>I'm always adapting to new paradigms. Right now I'm embracing <strong>AI as a force multiplier</strong> for engineering work, from AI-assisted development to prompt engineering and LLM-powered workflows. The way we build software is changing fast, and I want to be at the front of it.</p>
                     <p>Outside of work, you'll find me tinkering with <strong>Arduino</strong> and <strong>Raspberry Pi</strong> projects (gardening automation, building drones from scratch, DIY NAS), exploring hardware hacking, enjoying craft beers, skiing, or traveling to discover new cultures and flavors.</p>
+                    <p class="about-languages"><strong>Languages:</strong> Spanish (native), English (B2)</p>
                 </div>
             </div>
             <div class="about-stats reveal">
@@ -111,7 +114,7 @@
                     <div class="stat-top"><span class="stat-number" data-target="8">0</span><span class="stat-symbol">+</span></div>
                     <span class="stat-label">Years Experience</span>
                 </div>
-                <div class="stat" data-tooltip="BIFI, Hiberus, Brainy, Privalia, Veepee, Geko Cloud, Lansweeper">
+                <div class="stat" data-tooltip="BIFI, Hiberus/Brainy, Privalia/Veepee, Geko Cloud, Lansweeper">
                     <div class="stat-top"><span class="stat-number" data-target="7">0</span></div>
                     <span class="stat-label">Companies</span>
                 </div>
@@ -130,6 +133,7 @@
                 <span class="section-number">02.</span> Experience
             </h2>
             <div class="timeline">
+                <!-- Lansweeper -->
                 <div class="timeline-item reveal" data-year="2023">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
@@ -137,146 +141,165 @@
                             <h3>Senior Platform Engineer</h3>
                             <span class="timeline-company">Lansweeper</span>
                         </div>
-                        <span class="timeline-date">Aug 2023 — Present</span>
-                        <p class="timeline-desc">Building and maintaining the platform that enables development teams to ship faster and safer. Infrastructure as Code, Kubernetes cluster management, CI/CD pipelines, and developer tooling at scale.</p>
+                        <span class="timeline-date">Aug 2023 — Present (2+ yrs)</span>
+                        <ul class="timeline-list">
+                            <li>Building and maintaining the platform that enables dev teams to ship faster and safer</li>
+                            <li>Infrastructure as Code and Kubernetes cluster management at scale</li>
+                            <li>CI/CD pipelines and developer tooling</li>
+                        </ul>
                         <div class="timeline-tags">
                             <span class="tag">AWS</span>
                             <span class="tag">Kubernetes</span>
                             <span class="tag">Terraform</span>
+                            <span class="tag">Terragrunt</span>
+                            <span class="tag">Helm</span>
+                            <span class="tag">GitHub Actions</span>
+                            <span class="tag">Go</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">AI-assisted workflows</span>
                             <span class="tag">DevOps</span>
-                            <span class="tag">Cloud</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="timeline-item reveal" data-year="2022">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Cloud Platform Engineer / Architect</h3>
-                            <span class="timeline-company">Geko Cloud</span>
-                        </div>
-                        <span class="timeline-date">Dec 2022 — Aug 2023</span>
-                        <p class="timeline-desc">Helped customers design and architect cloud solutions on GCP. Infrastructure as Code with Terraform/Terragrunt, CI/CD pipelines, and GitOps workflows for scalable, resilient architectures.</p>
-                        <div class="timeline-tags">
-                            <span class="tag">GCP</span>
-                            <span class="tag">Terraform</span>
-                            <span class="tag">CI/CD</span>
-                            <span class="tag">IaC</span>
-                        </div>
-                    </div>
-                </div>
-
+                <!-- Geko Cloud (grouped with growth) -->
                 <div class="timeline-item reveal" data-year="2020">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>SRE Lead | Cloud Engineer</h3>
+                            <h3>SysOps → SRE Lead → Cloud Architect</h3>
                             <span class="timeline-company">Geko Cloud</span>
                         </div>
-                        <span class="timeline-date">Dec 2020 — Dec 2022</span>
-                        <p class="timeline-desc">Created and led the SRE team from scratch. Managed multiple customers and their KPIs, built proactive monitoring, HA architectures, and incident response processes. Mentored team members to be critical and self-demanding.</p>
+                        <span class="timeline-date">Apr 2020 — Aug 2023 (3 yrs 5 mos)</span>
+                        <div class="timeline-growth">
+                            <div class="growth-step">
+                                <span class="growth-marker"></span>
+                                <div class="growth-info">
+                                    <strong>Cloud Platform Engineer / Architect</strong>
+                                    <span>Dec 2022 — Aug 2023 (9 mos)</span>
+                                    <ul class="timeline-list">
+                                        <li>Helped customers design and architect cloud solutions on GCP</li>
+                                        <li>Terraform/Terragrunt, CI/CD pipelines, and GitOps workflows</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="growth-step">
+                                <span class="growth-marker"></span>
+                                <div class="growth-info">
+                                    <strong>SRE Lead | Cloud Engineer</strong>
+                                    <span>Dec 2020 — Dec 2022 (2 yrs)</span>
+                                    <ul class="timeline-list">
+                                        <li>Created and led the SRE team from scratch</li>
+                                        <li>Managed multiple customers and their KPIs</li>
+                                        <li>Built proactive monitoring, HA architectures, and incident response</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="growth-step">
+                                <span class="growth-marker"></span>
+                                <div class="growth-info">
+                                    <strong>SysOps / DevOps Cloud Engineer</strong>
+                                    <span>Apr 2020 — Dec 2020 (9 mos)</span>
+                                </div>
+                            </div>
+                        </div>
                         <div class="timeline-tags">
                             <span class="tag">GCP</span>
+                            <span class="tag">AWS</span>
+                            <span class="tag">Kubernetes</span>
                             <span class="tag">Terraform</span>
+                            <span class="tag">Terragrunt</span>
+                            <span class="tag">Helm</span>
+                            <span class="tag">GitOps</span>
                             <span class="tag">SRE</span>
                             <span class="tag">CI/CD</span>
+                            <span class="tag">Python</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="timeline-item reveal" data-year="2020">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>SysOps / DevOps Cloud Engineer</h3>
-                            <span class="timeline-company">Geko Cloud</span>
-                        </div>
-                        <span class="timeline-date">Apr 2020 — Dec 2020</span>
-                        <div class="timeline-tags">
-                            <span class="tag">GCP</span>
-                            <span class="tag">Terraform</span>
-                            <span class="tag">DevOps</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item reveal" data-year="2019">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>SysOps Engineer</h3>
-                            <span class="timeline-company">Veepee</span>
-                        </div>
-                        <span class="timeline-date">Jun 2019 — Mar 2020</span>
-                        <p class="timeline-desc">Systems operations in a high-traffic e-commerce environment. Infrastructure automation, incident response, and reliability improvements.</p>
-                        <div class="timeline-tags">
-                            <span class="tag">Terraform</span>
-                            <span class="tag">DevOps</span>
-                            <span class="tag">IaC</span>
-                        </div>
-                    </div>
-                </div>
-
+                <!-- Privalia / Veepee (grouped) -->
                 <div class="timeline-item reveal" data-year="2018">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Systems Engineer (DevOps)</h3>
-                            <span class="timeline-company">Privalia</span>
+                            <h3>Systems / SysOps Engineer</h3>
+                            <span class="timeline-company">Privalia → Veepee</span>
                         </div>
-                        <span class="timeline-date">Oct 2018 — Jun 2019</span>
+                        <span class="timeline-date">Oct 2018 — Mar 2020 (1 yr 6 mos)</span>
+                        <p class="timeline-note">Privalia was acquired by Veepee during this period</p>
+                        <ul class="timeline-list">
+                            <li>Fully automated the provisioning system, exposing APIs for multi-source access</li>
+                            <li>Applied AI techniques to improve commonly-used internal tooling</li>
+                            <li>AWS Infrastructure as Code with Terraform, Jenkins pipelines</li>
+                            <li>Security automation with Salt/Ansible</li>
+                            <li>Managed large sources of truth (Netbox, openDCIM, phpIPAM)</li>
+                            <li>Reverse engineered existing projects to add new features</li>
+                        </ul>
                         <div class="timeline-tags">
+                            <span class="tag">AWS</span>
                             <span class="tag">Terraform</span>
-                            <span class="tag">CI/CD</span>
+                            <span class="tag">Jenkins</span>
+                            <span class="tag">Ansible</span>
+                            <span class="tag">Salt</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">Netbox</span>
                             <span class="tag">DevOps</span>
                         </div>
                     </div>
                 </div>
 
+                <!-- Hiberus / Brainy (grouped) -->
                 <div class="timeline-item reveal" data-year="2017">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
                             <h3>System Administrator (DevOps)</h3>
-                            <span class="timeline-company">Brainy Inteligencia Semántica</span>
+                            <span class="timeline-company">Hiberus / Brainy</span>
                         </div>
-                        <span class="timeline-date">Dec 2017 — Oct 2018</span>
+                        <span class="timeline-date">Nov 2017 — Oct 2018 (1 yr)</span>
+                        <ul class="timeline-list">
+                            <li>Designed cluster and cloud-based systems on AWS and private cloud</li>
+                            <li>CI/CD with Jenkins, monitoring with Zabbix, Graylog, and ELK</li>
+                            <li>KVM/QEMU virtualization, early Docker/Kubernetes adoption</li>
+                            <li>Tech-related business relationships</li>
+                        </ul>
                         <div class="timeline-tags">
+                            <span class="tag">AWS</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">KVM/QEMU</span>
+                            <span class="tag">Jenkins</span>
+                            <span class="tag">Ansible</span>
+                            <span class="tag">Zabbix</span>
+                            <span class="tag">ELK</span>
+                            <span class="tag">Graylog</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Linux</span>
                             <span class="tag">CI/CD</span>
                             <span class="tag">DevOps</span>
-                            <span class="tag">IaC</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="timeline-item reveal" data-year="2017">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>System Administrator / DevOps</h3>
-                            <span class="timeline-company">Hiberus Inteligencia</span>
-                        </div>
-                        <span class="timeline-date">Nov 2017 — Dec 2017</span>
-                        <div class="timeline-tags">
-                            <span class="tag">SysAdmin</span>
-                            <span class="tag">DevOps</span>
-                            <span class="tag">IaC</span>
-                        </div>
-                    </div>
-                </div>
-
+                <!-- BIFI -->
                 <div class="timeline-item reveal" data-year="2017">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
                             <h3>SysAdmin / DevOps Intern</h3>
-                            <span class="timeline-company">BIFI — Instituto de Biocomputación y Física de Sistemas Complejos</span>
+                            <span class="timeline-company">BIFI — Institute of Biocomputation and Physics of Complex Systems</span>
                         </div>
-                        <span class="timeline-date">Feb 2017 — Jun 2017</span>
-                        <p class="timeline-desc">Grid & Cloud area (CESAR). Deployment, administration, monitoring, and testing of OpenStack-based cloud infrastructures. Task automation.</p>
+                        <span class="timeline-date">Feb 2017 — Jun 2017 (5 mos)</span>
+                        <ul class="timeline-list">
+                            <li>Grid & Cloud area (CESAR, Arag&oacute;n's Supercomputing Center)</li>
+                            <li>Deployed, administered, and tested OpenStack-based cloud infrastructures</li>
+                            <li>Monitoring and task automation on Linux systems</li>
+                        </ul>
                         <div class="timeline-tags">
                             <span class="tag">OpenStack</span>
+                            <span class="tag">Linux</span>
                             <span class="tag">SysAdmin</span>
                             <span class="tag">Cloud</span>
                         </div>
@@ -324,6 +347,8 @@
                         <span class="skill-tag">C/C++</span>
                         <span class="skill-tag">React</span>
                         <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">AI/LLM Tooling</span>
+                        <span class="skill-tag">Prompt Engineering</span>
                     </div>
                 </div>
                 <div class="skill-category">
@@ -337,6 +362,7 @@
                         <span class="skill-tag">Jenkins</span>
                         <span class="skill-tag">GitOps</span>
                         <span class="skill-tag">Ansible</span>
+                        <span class="skill-tag">Puppet</span>
                         <span class="skill-tag">CI/CD Pipelines</span>
                     </div>
                 </div>
@@ -349,6 +375,8 @@
                         <span class="skill-tag">Cybersecurity</span>
                         <span class="skill-tag">Digital Forensics</span>
                         <span class="skill-tag">Kyverno</span>
+                        <span class="skill-tag">ELK</span>
+                        <span class="skill-tag">Zabbix</span>
                         <span class="skill-tag">Monitoring</span>
                         <span class="skill-tag">Observability</span>
                         <span class="skill-tag">Incident Response</span>
@@ -386,11 +414,90 @@
         </div>
     </section>
 
-    <!-- Open Source -->
-    <section class="section section-alt" id="opensource">
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
         <div class="container">
             <h2 class="section-title reveal">
-                <span class="section-number">04.</span> Open Source & Community
+                <span class="section-number">04.</span> Remarkable Projects
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <h3>Prosody XMPP on Kubernetes</h3>
+                        <div class="project-tags">
+                            <span class="tag">Lua</span>
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">Distributed Systems</span>
+                        </div>
+                    </div>
+                    <p>Hacked the Prosody XMPP server to support multi-replica Kubernetes deployments. Transformed it from a single-instance system into a distributed one, scaling from hundreds to thousands of concurrent users.</p>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <h3>Bare-Metal Kubernetes the Hard Way</h3>
+                        <div class="project-tags">
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">OpenVPN</span>
+                            <span class="tag">Networking</span>
+                        </div>
+                    </div>
+                    <p>Deployed a Kubernetes cluster from scratch across three Hetzner servers that weren't in the same network. Created a VPN (OpenVPN) to connect them, configured Flannel CNI over the VPN interface, and managed everything with kubeadm. Posted workarounds to the community. (2018)</p>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <h3>NLU-Powered Slack Bot for MaaS</h3>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">NLU</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">asyncio</span>
+                        </div>
+                    </div>
+                    <p>Built a Slack bot using natural language understanding to let users provision machines via MaaS API through plain English. Included a Flask API for remote control. Had to dig into Python's asyncio/uvloop internals to make Slack SDK and Flask coexist. Fix was shared with the Slack community.</p>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <h3>MaaS Debian Support Hack</h3>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">MaaS</span>
+                            <span class="tag">Canonical</span>
+                        </div>
+                    </div>
+                    <p>Hacked Canonical's MaaS (Metal as a Service) to support Debian images, which wasn't natively available. Contributed findings back to the project.</p>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <h3>WoW TrinityCore Contributions</h3>
+                        <div class="project-tags">
+                            <span class="tag">C++</span>
+                            <span class="tag">Lua</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                    </div>
+                    <p>Started contributing to an open source World of Warcraft emulator at age 16. Wrote C++ and Lua patches for the game core, and created PHP scripts for a complete database migration between emulators with entirely different schemas.</p>
+                </div>
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <h3>DIY Hardware Projects</h3>
+                        <div class="project-tags">
+                            <span class="tag">Arduino</span>
+                            <span class="tag">Raspberry Pi</span>
+                            <span class="tag">C</span>
+                        </div>
+                    </div>
+                    <p>Gardening automation with Arduino, drone built from scratch using Arduino, making a camera sensor take photos without buffer using pure C, and a custom NAS with Raspberry Pi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Open Source & Community -->
+    <section class="section" id="opensource">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="section-number">05.</span> Open Source & Community
             </h2>
             <div class="opensource-intro reveal">
                 <p>I'm a strong believer in open source and giving back to the community. As an engineer, I constantly dig into source code to understand what's going on under the hood. When I find bugs or things that could be better, I contribute back. Detailed issues, PRs, architectural discussions... there are very few open source projects I've worked with that I haven't contributed to in some way. Here are some of the <strong>cloud-native</strong>, <strong>IaC</strong>, and <strong>service mesh</strong> projects I've been involved with.</p>
@@ -484,6 +591,100 @@
                     </div>
                 </a>
             </div>
+            <!-- Direct contributions -->
+            <h3 class="subsection-title reveal">Direct Contributions</h3>
+            <div class="contributions-list reveal">
+                <div class="contrib-item">
+                    <span class="contrib-name">Canonical MaaS</span>
+                    <span class="contrib-lang">Python</span>
+                    <span class="contrib-detail">Hacked to support Debian images, bug reports, PRs</span>
+                </div>
+                <div class="contrib-item">
+                    <span class="contrib-name">Ansible</span>
+                    <span class="contrib-lang">Python</span>
+                    <span class="contrib-detail">Bug fixes and improvements</span>
+                </div>
+                <div class="contrib-item">
+                    <span class="contrib-name">Netbox</span>
+                    <span class="contrib-lang">Python</span>
+                    <span class="contrib-detail">Issues and contributions</span>
+                </div>
+                <div class="contrib-item">
+                    <span class="contrib-name">Slack SDK</span>
+                    <span class="contrib-lang">Python</span>
+                    <span class="contrib-detail">asyncio/uvloop fix shared with the community</span>
+                </div>
+                <div class="contrib-item">
+                    <span class="contrib-name">TrinityCore</span>
+                    <span class="contrib-lang">C++ / Lua</span>
+                    <span class="contrib-detail">Game core patches since age 16</span>
+                </div>
+                <div class="contrib-item">
+                    <span class="contrib-name">Fastlane</span>
+                    <span class="contrib-lang">Ruby</span>
+                    <span class="contrib-detail">Contributions</span>
+                </div>
+            </div>
+
+            <!-- Speaking & Writing -->
+            <h3 class="subsection-title reveal">Speaking & Writing</h3>
+            <div class="speaking-grid reveal">
+                <div class="speaking-item">
+                    <div class="speaking-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+                    </div>
+                    <div class="speaking-info">
+                        <strong>Kubernetes Community Days (KCD)</strong>
+                        <p>Talk about Kubernetes and KubeSphere</p>
+                    </div>
+                </div>
+                <div class="speaking-item">
+                    <div class="speaking-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+                    </div>
+                    <div class="speaking-info">
+                        <strong>Internal tech talks</strong>
+                        <p>Multiple talks about Kubernetes, cloud, and DevOps to colleagues and customers at Geko Cloud</p>
+                    </div>
+                </div>
+                <a href="https://geko.cloud/en/kubernetes-cronjobs-a-deeper-look/" target="_blank" rel="noopener" class="speaking-item speaking-link">
+                    <div class="speaking-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                    </div>
+                    <div class="speaking-info">
+                        <strong>Kubernetes CronJobs: A Deeper Look</strong>
+                        <p>Blog post at Geko Cloud</p>
+                    </div>
+                </a>
+                <a href="https://geko.cloud/en/gcp-cloud-sql-recover-database/" target="_blank" rel="noopener" class="speaking-item speaking-link">
+                    <div class="speaking-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                    </div>
+                    <div class="speaking-info">
+                        <strong>GCP Cloud SQL: Recover a Database</strong>
+                        <p>Blog post at Geko Cloud</p>
+                    </div>
+                </a>
+                <a href="https://geko.cloud/en/recover-accidentally-deleted-aws-elastic-ip/" target="_blank" rel="noopener" class="speaking-item speaking-link">
+                    <div class="speaking-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                    </div>
+                    <div class="speaking-info">
+                        <strong>Recover Accidentally Deleted AWS Elastic IP</strong>
+                        <p>Blog post at Geko Cloud</p>
+                    </div>
+                </a>
+                <a href="https://geko.cloud/en/gcp-gke-new-logging-system/" target="_blank" rel="noopener" class="speaking-item speaking-link">
+                    <div class="speaking-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                    </div>
+                    <div class="speaking-info">
+                        <strong>GCP GKE New Logging System</strong>
+                        <p>Blog post at Geko Cloud</p>
+                    </div>
+                </a>
+            </div>
+
             <div class="opensource-cta reveal">
                 <a href="https://github.com/juan-vg" target="_blank" rel="noopener" class="btn-outline">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -497,7 +698,7 @@
     <section class="section section-alt" id="education">
         <div class="container">
             <h2 class="section-title reveal">
-                <span class="section-number">05.</span> Education & Certifications
+                <span class="section-number">06.</span> Education & Certifications
             </h2>
 
             <!-- Degree -->
@@ -508,7 +709,7 @@
                 <div class="edu-info">
                     <h3>Computing Engineering Degree</h3>
                     <p class="edu-school">Universidad de Zaragoza</p>
-                    <p class="edu-detail">Specialty in Systems Administration. Additional focus on hardware, virtualization internals, and low-level systems.</p>
+                    <p class="edu-detail">Specialty in Systems Administration. Distributed systems, concurrency and parallelism, database design (Oracle, MySQL, MongoDB), virtualization (KVM/QEMU), web and mobile development, and project management.</p>
                 </div>
             </div>
 
@@ -564,7 +765,7 @@
     <section class="section" id="testimonials">
         <div class="container">
             <h2 class="section-title reveal">
-                <span class="section-number">06.</span> What People Say
+                <span class="section-number">07.</span> What People Say
             </h2>
             <div class="testimonials-grid">
                 <div class="testimonial-card reveal">
@@ -613,7 +814,7 @@
     <section class="section section-alt" id="contact">
         <div class="container">
             <h2 class="section-title reveal">
-                <span class="section-number">07.</span> Get In Touch
+                <span class="section-number">08.</span> Get In Touch
             </h2>
             <div class="contact-content reveal">
                 <p class="contact-text">Interested in working together or just want to say hi? Feel free to reach out.</p>
